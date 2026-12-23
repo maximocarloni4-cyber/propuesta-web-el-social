@@ -1,0 +1,9 @@
+/* El Social Bar&Pub: colores y letras. Cambiá acá y cambia toda la web */
+:root{
+  --paper:#F4BE3A; --paper2:#FBD36B; --field:#FFF6DC;
+  --ink:#1C1710; --soft:#3A2F1C; --muted:#4E401F;
+  --line:#D09B1C; --edge:#7A5C14;
+  --accent:#A3201A; --accent2:#7F1712; --on:#FFFFFF; --accent-t:#8E1914;
+  --disp:'Bowlby One',Georgia,serif; --sans:'Work Sans',system-ui,sans-serif;
+  --dw:400; --ds:0.8; --ds3:0.78; --ls:-.015em; --r:14px; --rb:999px;
+}
