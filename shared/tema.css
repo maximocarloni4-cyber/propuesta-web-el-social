@@ -1,9 +1,9 @@
 /* El Social Bar&Pub: colores y letras. Cambiá acá y cambia toda la web */
 :root{
-  --paper:#F4BE3A; --paper2:#FBD36B; --field:#FFF6DC;
-  --ink:#1C1710; --soft:#3A2F1C; --muted:#4E401F;
-  --line:#D09B1C; --edge:#7A5C14;
-  --accent:#A3201A; --accent2:#7F1712; --on:#FFFFFF; --accent-t:#8E1914;
-  --disp:'Bowlby One',Georgia,serif; --sans:'Work Sans',system-ui,sans-serif;
-  --dw:400; --ds:0.8; --ds3:0.78; --ls:-.015em; --r:14px; --rb:999px;
+  --paper:#170B2E; --paper2:#25124A; --field:#25124A;
+  --ink:#FBEFFF; --soft:#D9C8EC; --muted:#B3A0CC;
+  --line:#3D2670; --edge:#8871B0;
+  --accent:#FF6EC7; --accent2:#FF93D5; --on:#1A0826; --accent-t:#FF8AD2;
+  --disp:'Tilt Neon',Georgia,serif; --sans:'Rubik',system-ui,sans-serif;
+  --dw:400; --ds:1.04; --ds3:1.04; --ls:-.01em; --r:14px; --rb:999px; --scheme:dark;
 }

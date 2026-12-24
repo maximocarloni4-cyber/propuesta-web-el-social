@@ -42,3 +42,7 @@ Son de Unsplash (licencia gratuita, https://unsplash.com/license). Se reemplazan
 - banda-0.webp: https://images.unsplash.com/photo-1501386761578-eac5c94b800a
 - guitarra-2.webp: https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae
 - flores-0.webp: https://images.unsplash.com/photo-1530103862676-de8c9debad1d
+- guitarra-0.webp: https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4
+- guitarra-1.webp: https://images.unsplash.com/photo-1510915361894-db8b60106cb1
+- salon-1.webp: https://images.unsplash.com/photo-1414235077428-338989a2e8c0
+- banda-2.webp: https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f
