@@ -6,6 +6,23 @@ window.NEG={
  "tel": "03414970909",
  "pre": "plato-",
  "unico": 0,
+ "mano": {
+  "act": [
+   [
+    ".pl [data-sumar]",
+    ".gr"
+   ],
+   [
+    "#mw",
+    "#mt"
+   ]
+  ],
+  "ped": [
+   ".carta",
+   "ronda.html",
+   "Ver la ronda"
+  ]
+ },
  "sumado": "va en la ronda",
  "items": [
   {
